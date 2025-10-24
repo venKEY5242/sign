@@ -70,7 +70,7 @@ export default function Home() {
   return (
     <div className="w-screen h-screen flex flex-row gap-4 p-4">
       <div className="flex flex-col gap-4 items-center grow">
-        <h1 className="text-2xl text-white">ASL Fingerspell → English</h1>
+        <h1 className="text-2xl text-white">ISL Fingerspell → English</h1>
         <div className="border w-full h-full flex-col flex rounded">
           <Camera />
           <Transcription content={ASLTranscription} />
@@ -86,7 +86,7 @@ export default function Home() {
         </div>
       </div>
       <div className="flex flex-col gap-4 items-center grow">
-        <h1 className="text-2xl text-white">English → ASL</h1>
+        <h1 className="text-2xl text-white">English → ISL</h1>
         <div className="border w-full h-full flex-col flex rounded">
           <Visualization
             signingSpeed={signingSpeed}

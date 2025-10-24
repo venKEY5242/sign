@@ -8,7 +8,8 @@ opencv-python
 pgvector==0.2.5
 psycopg2-binary
 python-dotenv
+huggingface_hub==0.10.1
 sentence-transformers==2.2.2
-transformers=4.30.2
+transformers==4.21.2
 tensorflow
 tf-keras

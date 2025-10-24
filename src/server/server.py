@@ -8,6 +8,7 @@ from flask import Flask, Response
 from flask_socketio import SocketIO, emit
 from pgvector.psycopg2 import register_vector
 from sentence_transformers import SentenceTransformer
+import torch
 
 from utils.llm import LLM
 from utils.store import Store
@@ -101,7 +102,6 @@ def on_clear_transcription():
     Store.reset()
     emit("R-TRANSCRIPTION", Store.parsed)
     log.log(logging.INFO, "STORE RESET")
-
 
 @socketio.on("E-REQUEST-ANIMATION")
 def on_request_animation(words: str):
